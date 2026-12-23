@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf8'?>
+<resources>
+  <color name="background">#e0f2f1</color>
+  <color name="btn_pause_color">#f57c00</color>
+  <color name="btn_reset_color">#d32f2f</color>
+  <color name="btn_resume_color">#0288d1</color>
+  <color name="btn_start_color">#2e7d32</color>
+  <color name="primary">#00796b</color>
+  <color name="surface">#ffffff</color>
+  <color name="text_primary">#212121</color>
+  <color name="text_secondary">#757575</color>
+  <string name="app_name">Progress Demo</string>
+  <string name="btn_pause">Pause</string>
+  <string name="btn_reset">Reset</string>
+  <string name="btn_resume">Resume</string>
+  <string name="btn_start">Start</string>
+  <string name="lab_subtitle">Lab Exp 3: ProgressBar &amp; UI Handlers (2 Marks)</string>
+  <string name="status_completed">Task completed successfully! 🎉</string>
+  <string name="status_idle">Ready to begin</string>
+  <string name="status_running">Task in progress…</string>
+</resources>

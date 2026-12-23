@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" app:cardBackgroundColor="#ffffff" app:cardCornerRadius="14.0dp" app:cardElevation="2.0dp" app:strokeColor="#cbd5e1" app:strokeWidth="1.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="14.0dp" android:paddingVertical="10.0dp">
+                <ImageView android:id="@+id/ivAmritaLogo" android:layout_width="88.0dp" android:layout_height="48.0dp" android:src="@drawable/amrita_logo" android:scaleType="fitCenter" android:contentDescription="Amrita Vishwa Vidyapeetham" />
+                <View android:background="#cbd5e1" android:layout_width="1.0dp" android:layout_height="44.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#0f172a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yeshwanth Raj Selvaraj" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#a41d36" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Roll No: CH.SC.U4CYS23052" android:fontFamily="monospace" />
+                    <TextView android:textSize="11.0sp" android:textColor="#64748b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dept of Cyber Security (CYS)" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:cardBackgroundColor="@color/primary" app:cardCornerRadius="12.0dp" app:cardElevation="3.0dp">
+            <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" />
+                <TextView android:textSize="14.0sp" android:textColor="#b2dfdb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/lab_subtitle" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="12.0dp" app:cardElevation="4.0dp">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="48.0sp" android:textStyle="bold" android:textColor="@color/primary" android:id="@+id/tvPercent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0%" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/text_secondary" android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="20.0dp" android:text="@string/status_idle" />
+                <ProgressBar android:id="@+id/progressBarCircular" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginBottom="24.0dp" android:indeterminateTint="@color/primary" style="?android:progressBarStyleLarge" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/text_primary" android:id="@+id/tvStepInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp" android:text="Step: 0 / 100" />
+                <ProgressBar android:id="@+id/progressBarHorizontal" android:layout_width="match_parent" android:layout_height="18.0dp" android:max="100" android:progress="0" android:progressTint="@color/primary" android:progressBackgroundTint="#cfd8dc" style="?android:progressBarStyleHorizontal" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="12.0dp" app:cardElevation="3.0dp">
+            <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="Execution Controls" />
+                <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:rowCount="2" android:columnCount="2">
+                    <com.google.android.material.button.MaterialButton android:textSize="15.0sp" android:textStyle="bold" android:id="@+id/btnStart" android:layout_width="0.0dp" android:layout_height="52.0dp" android:layout_marginBottom="8.0dp" android:text="@string/btn_start" android:layout_marginEnd="6.0dp" android:layout_columnWeight="1.0" app:backgroundTint="@color/btn_start_color" />
+                    <com.google.android.material.button.MaterialButton android:textSize="15.0sp" android:textStyle="bold" android:id="@+id/btnPause" android:layout_width="0.0dp" android:layout_height="52.0dp" android:layout_marginBottom="8.0dp" android:text="@string/btn_pause" android:layout_marginStart="6.0dp" android:layout_columnWeight="1.0" app:backgroundTint="@color/btn_pause_color" />
+                    <com.google.android.material.button.MaterialButton android:textSize="15.0sp" android:textStyle="bold" android:id="@+id/btnResume" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="@string/btn_resume" android:layout_marginEnd="6.0dp" android:layout_columnWeight="1.0" app:backgroundTint="@color/btn_resume_color" />
+                    <com.google.android.material.button.MaterialButton android:textSize="15.0sp" android:textStyle="bold" android:id="@+id/btnReset" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="@string/btn_reset" android:layout_marginStart="6.0dp" android:layout_columnWeight="1.0" app:backgroundTint="@color/btn_reset_color" />
+                </GridLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="#e8f5e9" app:cardCornerRadius="12.0dp" app:cardElevation="2.0dp">
+            <LinearLayout android:orientation="vertical" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#2e7d32" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💡 Faculty Viva Highlights" />
+                <TextView android:textSize="12.0sp" android:textColor="#1b5e20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="• Uses Android Handler on Looper.getMainLooper() for UI thread safety.\n• Prevents duplicate timer instances on repeated Start taps.\n• Safely cancels pending callbacks in onDestroy() to prevent memory leaks." />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>
