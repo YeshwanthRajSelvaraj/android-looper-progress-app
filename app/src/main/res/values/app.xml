@@ -14,7 +14,7 @@
   <string name="btn_reset">Reset</string>
   <string name="btn_resume">Resume</string>
   <string name="btn_start">Start</string>
-  <string name="lab_subtitle">Lab Exp 3: ProgressBar &amp; UI Handlers (2 Marks)</string>
+  <string name="lab_subtitle">Progress Tracking &amp; UI Handlers</string>
   <string name="status_completed">Task completed successfully! 🎉</string>
   <string name="status_idle">Ready to begin</string>
   <string name="status_running">Task in progress…</string>
